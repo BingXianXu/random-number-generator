@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .bento-shadow-sm {
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+  }
+  .bento-shadow-md {
+    box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+  }
+  .bento-shadow-lg {
+    box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+  }
+  .bento-shadow-white-sm {
+    box-shadow: 2px 2px 0px 0px rgba(255,255,255,0.2);
+  }
+  .bento-shadow-white-md {
+    box-shadow: 4px 4px 0px 0px rgba(255,255,255,0.25);
+  }
+}
+
+/* Custom interactive active presses */
+.bento-btn-pushable {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.bento-btn-pushable:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px 0px rgba(0,0,0,1);
+}
+
